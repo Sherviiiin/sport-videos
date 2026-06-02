@@ -2,7 +2,7 @@
 
 A frontend web application for exploring and browsing sport-related videos by category, adding comments, rating videos, and managing basic admin pages.
 
-This repository contains the frontend part of a university course project, built with Vite/React and the YouTube API. The backend was developed by another teammate and is not included in this repository.
+This repository contains the frontend part of a university course project, built with Vite/React and the YouTube API. The backend was developed by another teammate and is not included in this repository. This university course project was developed in January 2024.
 
 ## Features
 
